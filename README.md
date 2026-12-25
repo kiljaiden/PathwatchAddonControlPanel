@@ -11,6 +11,10 @@ Activa, agrupa y revisa tus addons sin salir a la pantalla de personajes.
 > [!NOTE]
 > **[Descargar la versión 1.0.1](https://github.com/kiljaiden/PathwatchAddonControlPanel/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Pathwatch Addon Control Panel en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Accesorios
