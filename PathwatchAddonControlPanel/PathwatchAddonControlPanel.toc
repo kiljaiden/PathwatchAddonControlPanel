@@ -1,0 +1,24 @@
+## Interface: 30300
+## Title: Pathwatch Addon Control Panel
+## Notes: Gestor de accesorios dentro del juego: grupos, conjuntos, dependencias, rendimiento, problemas y buscador del accesorio culpable. Para todos los clientes, de 1.12 a Retail.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.1
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## IconTexture: Interface\AddOns\PathwatchAddonControlPanel\Media\Logo
+## AddonCompartmentFunc: PathwatchACP_OnAddonCompartmentClick
+## SavedVariables: PathwatchACPDB, PathwatchACP_Importar
+## X-Category: Interface Enhancements
+## X-Credits: Idea de Addon Control Panel (Sylvanaar, licencia MIT), a su vez basado en rMCP de Rophy y MCP de Saien.
+
+Canal.lua
+Letra.lua
+Compat.lua
+Nucleo.lua
+Kit.lua
+Ventana.lua
+Paginas\Lista.lua
+Paginas\Conjuntos.lua
+Paginas\Rendimiento.lua
+Paginas\Problemas.lua
+Paginas\Ajustes.lua
+Menu.lua
