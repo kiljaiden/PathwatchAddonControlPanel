@@ -572,6 +572,7 @@ ev:RegisterEvent("PLAYER_LOGIN")
 ev:SetScript("OnEvent", function(_, event, arg)
 	if event == "ADDON_LOADED" and arg == ADDON then
 		P:InitDB()
+		ns.Letra.hayBarras = true
 		ns.Letra:Init(function() return P.db.letra end)
 	elseif event == "PLAYER_LOGIN" then
 		P.char = A.PERCHAR and P.Me() or nil

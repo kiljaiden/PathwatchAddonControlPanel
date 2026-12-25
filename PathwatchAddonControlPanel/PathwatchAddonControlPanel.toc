@@ -2,7 +2,7 @@
 ## Title: Pathwatch Addon Control Panel
 ## Notes: Gestor de accesorios dentro del juego: grupos, conjuntos, dependencias, rendimiento, problemas y buscador del accesorio culpable. Para todos los clientes, de 1.12 a Retail.
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.0.1
+## Version: 1.0.2
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## IconTexture: Interface\AddOns\PathwatchAddonControlPanel\Media\Logo
 ## AddonCompartmentFunc: PathwatchACP_OnAddonCompartmentClick
